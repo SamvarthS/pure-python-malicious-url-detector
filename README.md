@@ -113,4 +113,4 @@ The domain check considers signals such as:
 
 * Built entirely in Python with no external ML dependencies.
 * Uses only URL-based features. No page rendering or live site inspection is performed.
-* This project is intended as a learning and research implementation, not a production replacement for libraries like XGBoost.
+* This project is not a production replacement for libraries like XGBoost.
