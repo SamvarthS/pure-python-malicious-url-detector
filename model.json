@@ -1,0 +1,404 @@
+{
+  "params": {
+    "n_estimators": 30,
+    "learning_rate": 0.2,
+    "max_depth": 3,
+    "min_samples_split": 4,
+    "reg_lambda": 1.0,
+    "gamma": 0.0,
+    "max_bins": 16
+  },
+  "base_score": -0.2876820724517809,
+  "trees": [
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 1.6050955414012738
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -1.305699481865285
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 1.361799929770943
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -1.1608155990307842
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 1.1936209090661265
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -1.0513099828115775
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 1.0689885809167587
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.9641184935907258
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.9715892803746645
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.8918089699323505
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.8922461248519881
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.8299019260985484
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.8254686297065886
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.7755875376187474
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.7678191373689467
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.7270528540871738
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.7170693460707895
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.6831022960709676
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.6717331695105873
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.6429309809292743
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.6307931911274275
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.6059836234468843
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.5935335786672038
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.5718644648124981
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.5594349908114438
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.540279200827746
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.5281072987436176
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.5109976692370456
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.49924617369121754
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.48383022480743626
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.47260505859365903
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.4586131394636582
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.4479771486377534
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.43519987278498407
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.4251838797767297
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.4134560667998859
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.4040676146435572
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.39325682063065437
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.3844869988333233
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.3744852944206672
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.3663139862312876
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.35703203664684074
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.34943188627605165
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.34079466429764577
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.33373402314532297
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.32567768140319237
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.31912275334858
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.31159232112577645
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.30550868954613936
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.29845635765299033
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.292810042519118
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.28619386948776226
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.2809520326608969
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.2747349546710696
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.2698663458310448
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.26401540736932994
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.25949062178792764
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.25397636832151615
+      }
+    },
+    {
+      "is_leaf": false,
+      "feature_index": 16,
+      "threshold": 0.5,
+      "left": {
+        "is_leaf": true,
+        "weight": 0.24976797059225148
+      },
+      "right": {
+        "is_leaf": true,
+        "weight": -0.2445639615541239
+      }
+    }
+  ]
+}

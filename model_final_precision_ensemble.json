@@ -1,0 +1,4257 @@
+{
+  "model_type": "weighted_ensemble",
+  "decision_threshold": 0.35,
+  "feature_names": [
+    "url_length",
+    "host_length",
+    "primary_domain_length",
+    "subdomain_length",
+    "path_length",
+    "query_length",
+    "fragment_length",
+    "letter_count",
+    "digit_count",
+    "digit_ratio",
+    "special_char_ratio",
+    "unique_char_ratio",
+    "full_url_entropy",
+    "domain_entropy",
+    "longest_token_length",
+    "dot_count",
+    "hyphen_count",
+    "underscore_count",
+    "slash_count",
+    "question_mark_count",
+    "equals_count",
+    "ampersand_count",
+    "at_count",
+    "hash_count",
+    "percent_count",
+    "semicolon_count",
+    "subdomain_count",
+    "path_segment_count",
+    "query_param_count",
+    "https_flag",
+    "has_port_flag",
+    "has_credentials_flag",
+    "ip_host_flag",
+    "shortener_flag",
+    "punycode_flag",
+    "suspicious_tld_flag",
+    "suspicious_token_count",
+    "suspicious_host_token_count",
+    "suspicious_path_token_count",
+    "host_digit_ratio",
+    "tld_length",
+    "long_host_flag",
+    "long_url_flag",
+    "double_slash_path_flag"
+  ],
+  "feature_schema_name": "url_only",
+  "feature_schema_version": 3,
+  "weights": [
+    0.0,
+    1.0
+  ],
+  "models": [
+    {
+      "model_type": "pure_python_xgboost",
+      "params": {
+        "n_estimators": 45,
+        "learning_rate": 0.12,
+        "max_depth": 4,
+        "min_samples_split": 8,
+        "reg_lambda": 1.0,
+        "gamma": 0.0,
+        "max_bins": 8,
+        "min_leaf_samples": 4,
+        "min_child_weight": 1.0,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "positive_class_weight": 3.63400450679654,
+        "decision_threshold": 0.39,
+        "feature_names": [
+          "url_length",
+          "host_length",
+          "primary_domain_length",
+          "subdomain_length",
+          "path_length",
+          "query_length",
+          "fragment_length",
+          "letter_count",
+          "digit_count",
+          "digit_ratio",
+          "special_char_ratio",
+          "unique_char_ratio",
+          "full_url_entropy",
+          "domain_entropy",
+          "longest_token_length",
+          "dot_count",
+          "hyphen_count",
+          "underscore_count",
+          "slash_count",
+          "question_mark_count",
+          "equals_count",
+          "ampersand_count",
+          "at_count",
+          "hash_count",
+          "percent_count",
+          "semicolon_count",
+          "subdomain_count",
+          "path_segment_count",
+          "query_param_count",
+          "https_flag",
+          "has_port_flag",
+          "has_credentials_flag",
+          "ip_host_flag",
+          "shortener_flag",
+          "punycode_flag",
+          "suspicious_tld_flag",
+          "suspicious_token_count",
+          "suspicious_host_token_count",
+          "suspicious_path_token_count",
+          "host_digit_ratio",
+          "tld_length",
+          "long_host_flag",
+          "long_url_flag",
+          "double_slash_path_flag"
+        ],
+        "random_state": 42
+      },
+      "feature_schema_name": "url_only",
+      "feature_schema_version": 3,
+      "base_score": -1.2903352101483727,
+      "trees": [
+        {
+          "is_leaf": false,
+          "feature_index": 7,
+          "threshold": 13.5,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 14,
+            "threshold": 29.5,
+            "left": {
+              "is_leaf": true,
+              "weight": 0.08607580580162942
+            },
+            "right": {
+              "is_leaf": true,
+              "weight": 3.496791706066753
+            }
+          },
+          "right": {
+            "is_leaf": true,
+            "weight": 2.3175929656487977
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 1.3183439697063752
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.78051685817638,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.238990413613403,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 24,
+              "threshold": 9.5,
+              "left": {
+                "is_leaf": true,
+                "weight": 0.48999856819099835
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 2.747429163538306
+              }
+            },
+            "right": {
+              "is_leaf": true,
+              "weight": 0.8291639366438902
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.9051554019947217,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.478713768115942,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 0,
+                "threshold": 76.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.73968519407868
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 3.268195400387103
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.07275132275132275,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.285940089050889
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.8440493370880064
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.5300120048019208,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.989953899752514,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 3.0053873313815416
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 3.3044422064149637
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 4.188426876893592,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.5296211257627164
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 3.2242743102949922
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 9,
+          "threshold": 0.07569391392920805,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.606127104137061,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.6183473389355743,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.5388292730585906,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.033230934940281676
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.8544131814896256
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 5,
+                "threshold": 14.0,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.2593105380269968
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.6481810725246375
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.061991093360389,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 1,
+                "threshold": 56.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.7406659938369926
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.258249311327014
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.031088917525773196,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.359500832236127
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.6041471755516685
+                }
+              }
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 3.8786841479181806,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 39,
+              "threshold": 0.3449519230769231,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.5724503550461275,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.1318296584997152
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.9533143863476572
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.7466216216216216,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.1932263800399596
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 3.7846326843889417
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.473300883861573,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.7191572918469555,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.0365274292342073
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.5353545378081597
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.8490542645098724,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.93288168137507
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.5847883018984676
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 3.6395604043637695,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.25494519698550816
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.131042193856441,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.025487230976589,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.8858280691364318,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9534991909838841
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.7015181074908425
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.4818796068796069,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.1913655661140152
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.9494441978823385
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.457270290796676,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 17,
+                "threshold": 0.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.038433505750992
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1322287872857597
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 4,
+                "threshold": 54.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.2048561347428963
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.4069230631443173
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.6674473578203036
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.03825404526358,
+          "left": {
+            "is_leaf": true,
+            "weight": 0.21273984964256143
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.348434708492862,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.6245995009662737,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.17445652173913043,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.1210280934416583
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.5639558595524354
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.04379795396419438,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.5607214501271716
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.7912819203067547
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.17550555778759874,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.3319209039548022,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.9199006722141663
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.6398858237423874
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.8062389286533893,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.9619012313009685
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.8155397898386898
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.49853935239340935
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.4371220191146838
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 3.636136547724204,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.523543809286173,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 2.9057018234425094,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 0,
+                "threshold": 21.0,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.8158829926820513
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.680320403939354
+                }
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": -0.34717864228630413
+              }
+            },
+            "right": {
+              "is_leaf": true,
+              "weight": -0.5428808907864341
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 3.998731055218614,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 3.698407498184908,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 4,
+                "threshold": 1.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.27192984102569034
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.5641716645140316
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 4,
+                "threshold": 9.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.7200610556467731
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.2363297890838
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.443737048543936,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.4992275444280247,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9298357205995423
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.393803254192517
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.07090118866837723,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.61404039207659
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.3738696899399014
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.32959032589643733
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.29349771666065416
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.7799326124602235,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 11,
+            "threshold": 0.6566964285714285,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.1564536459234778,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.03629776021080369,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.4225834848382981
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.7535853441451494
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.04669331395348837,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.5846627359797513
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.8222570633492172
+                }
+              }
+            },
+            "right": {
+              "is_leaf": true,
+              "weight": -0.37788054690834916
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 39,
+            "threshold": 0.6256256256256256,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.6211556383970177,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 8,
+                "threshold": 1.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.03263467250129
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.425958889217911
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 4.08440934524794,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.3453516964225607
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1756490163395485
+                }
+              }
+            },
+            "right": {
+              "is_leaf": true,
+              "weight": 1.365004744850994
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.038994668090783,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 3.821261469300441,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 27,
+              "threshold": 34.5,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.535120401474836,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.2565224290081388
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.20751398777452
+                }
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 2.149598238317754
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.8434976260021454,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.7832395964338246,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.101508952666797
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.5894977604646736
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.8613887120054082,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.0028171458993391813
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.6454191620874192
+                }
+              }
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.350026803636902,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.197121270915908,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 4.0901333943733125,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.848096487915797
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1394550601167794
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 17,
+                "threshold": 0.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.1745615113089602
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.203561709476407
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.45246862317134,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 1,
+                "threshold": 23.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.967394824930685
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.3688964954309844
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 4,
+                "threshold": 311.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.3758238705495727
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.5433476446950233
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.20175445607130252
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.6230224757220695,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.00022965037190806673
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 39,
+            "threshold": 0.015877016129032258,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.563301282051282,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.10591491841491842,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8845953158124101
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.3042263033162234
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.8377192982456141,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.13355809006773206
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.6557613258205813
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.29603547209181014,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.409737309895319,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.3349150433719381
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1896826395005002
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 7,
+                "threshold": 14.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.8032078279984542
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.3386527234307444
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.15579149270137732
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.13727561657670279
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.12694905925348632
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.10019273271143518
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.0373888814577334,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.12683628986030646
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 14,
+            "threshold": 12.5,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 27,
+              "threshold": 1.5,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.031754032258064516,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8507424609335442
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.2071083130271656
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.3620104841196423,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.0332967839405827
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.40617574369821147
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.280283579657146,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.05607966457023061,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.734090554850882
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.08001769342719
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.1400679117147708,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.158949807733771
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.3123456115482128
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 3.6394654715461723,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.4538539867393595
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 10,
+            "threshold": 0.05540208717004297,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 3.8829442332659827,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.7440928610629705,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.04416233292890897
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.4755008142350857
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 4.307004290365697,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6958600807096966
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1215068021686145
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.8248081841432224,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.929015952971452,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.7135728842385471
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0407898866975358
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 4,
+                "threshold": 3.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.1074315107841398
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.8420780682307345
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.06962546513774778
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.06807445900263395
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 3.7891301925896914,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.3014873567588977
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.496352379737159,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 4.006742783016245,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.8516483516483516,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.562364245662856
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.2926731077869789
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 4.091443368202436,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.5104426860652922
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0636125122272548
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 10,
+              "threshold": 0.07380174291938998,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 14,
+                "threshold": 19.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8788783700857944
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.234419794005999
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 25,
+                "threshold": 3.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9062187154015506
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -2.098421303632135
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.05608013792029639
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.7783645097711984,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.041302866989629615
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.905251153840788,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.8434976260021454,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.08452380952380953,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.052082209059377736
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.8896605546465651
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.10874155405405406,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.2200476999097552
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0668920095751964
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 4.09862331670439,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.03774928774928775,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.3045216950013664
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.988589346106711
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 0,
+                "threshold": 32.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6830959609473954
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1356830558726545
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 10,
+          "threshold": 0.04896632566069906,
+          "left": {
+            "is_leaf": true,
+            "weight": 0.010635576211107127
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 3.7399938959341776,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 8,
+              "threshold": 7.5,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.664015267002358,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.27081625283328237
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.30537353281101576
+                }
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 1.882417755187651
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.672548847042913,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.5113695090439276,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.7293296499819557
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.524838069782212
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 14,
+                "threshold": 16.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.7471229004962452
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1345905712487947
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.037620316439127166
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.0345011071418115,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.11229559682653989
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.4977662426729195,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 4.139414040409486,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.8787564170981046,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.4555208081317841
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.850182872696274
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 3,
+                "threshold": 18.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8107399798903306
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.115404112972986
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.2071068124474348,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.06391489361702127,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.0526230273325
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.5168475616959044
+                }
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 1.1534361922687346
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.03529881440817,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.09682329836645191
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.49495322515809,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 3,
+              "threshold": 20.5,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.15894736842105261,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.3837271120850706
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0866614163412582
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 4.156079640328984,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.7808420064371657
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1262183996020203
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 8,
+              "threshold": 14.5,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.0485837922895358,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.0339705370243077
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.3507973480217846
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.06732131054669058,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.134005735131711
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.9609730887735435
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 10,
+          "threshold": 0.04987562189054727,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.0019376121901008147
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 9,
+            "threshold": 0.11483516483516484,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.012989203778677462,
+              "left": {
+                "is_leaf": true,
+                "weight": 0.009642595985431915
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 0,
+                "threshold": 34.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.1480493290740144
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.24198215765684952
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.17974358974358973,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.11834733893557423,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6640574979943532
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -1.1991895839860156
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 25,
+                "threshold": 1.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9827884703215863
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -2.780944643730966
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.03240713852989347
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.015091874660947156
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.02153448537769971
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.017601480671267423
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.038994668090783,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.10610510888459064
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.349569028598739,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 4.126193664019926,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.4206550202668673,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.018796914228576517
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.5794484646719555
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.5513157894736842,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.084944460012275
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.6492546627359124
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.1758750508750509,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.664015267002358,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.4802293356624234
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.9769810932357946
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.28435869760748334,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9424588455604304
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.119474671145549
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.7750529482049586,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.3348208208863754,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 10,
+              "threshold": 0.0103359863255168,
+              "left": {
+                "is_leaf": true,
+                "weight": -0.18659751154994392
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.05466998754669987,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6324018892683233
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.14433428838410792
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.691178954040157,
+              "left": {
+                "is_leaf": true,
+                "weight": -0.018950741420493196
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.03229166666666666,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.0780152649699498
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.9732956943567663
+                }
+              }
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 39,
+            "threshold": 0.027402402402402402,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 10,
+              "threshold": 0.03007688828584351,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.6191683569979716,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.2662470359682669
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.422043613796208
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.4131884057971015,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9206149570167307
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.24578181718996434
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 1,
+              "threshold": 21.5,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 14,
+                "threshold": 10.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6832757857403897
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.18449669318452588
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 3,
+                "threshold": 33.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9348951425159697
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1062615607311397
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.780893041524345,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.5327259734223255,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 3,
+              "threshold": 29.5,
+              "left": {
+                "is_leaf": true,
+                "weight": -0.07997406935070213
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 1.9171978121563282
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.752381990285216,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.5646378282312465,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.1493324666577465
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.060811943175280124
+                }
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 1.8386134450570784
+              }
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 0,
+            "threshold": 25.5,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 4,
+              "threshold": 6.0,
+              "left": {
+                "is_leaf": true,
+                "weight": -0.2654050964399887
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 0.7523134359970702
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 39,
+              "threshold": 0.12095088819226751,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 4.151165189684816,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.5119337111154963
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.9987971287619927
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.2891006842619746,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8873441529459576
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1163465173869958
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.016892883913334364
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.008803904802908996
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 3.7907535276318765,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.24523051051123665
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.498803303104136,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.029055860419304913,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.7618368601866683,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.5352577662221017
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.05234904963311819
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.9778608452990003,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.90594385917368
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.4928795200352822
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.1697680456984594,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.04987562189054727,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9814357160153645
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.289733109518005
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 4.616985821461638,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8810201966635595
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0695075784196764
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.037979056698109,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 3.8208453366605295,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 4,
+              "threshold": 249.0,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.14953545876722,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.6844958017578051
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.07822024256215801
+                }
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 2.0357910210508794
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.6789368431446237,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.8791876417691515,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8519259258995238
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.5588962368905653
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.964274503034144,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.13064209679076041
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.6660339209411301
+                }
+              }
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.498207830729042,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 4.027444067180857,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.482949146382631,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.07489023631435193
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.5289262926713725
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.6348484848484848,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9027339631255622
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.20713505279136601
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.5817663762306005,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.0822072072072072,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.44089850738450975
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.061009510727573
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 14,
+                "threshold": 21.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.7030923992585647
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0617105218580998
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.038994668090783,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.05614021338983025
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.6422606651904035,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.2805228758169935,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.3270831507929554,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8012641537234495
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.007800942315558102
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 24,
+                "threshold": 1.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.0541090336086298
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.005201196328650756
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.373543535653784,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.014185110663983903,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.43393618740557954
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.75228379601139
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.912287184118549,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.821607184638859
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0204622379476491
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.005547193276949828
+        }
+      ]
+    },
+    {
+      "model_type": "pure_python_xgboost",
+      "params": {
+        "n_estimators": 45,
+        "learning_rate": 0.14,
+        "max_depth": 4,
+        "min_samples_split": 8,
+        "reg_lambda": 1.0,
+        "gamma": 0.0,
+        "max_bins": 8,
+        "min_leaf_samples": 4,
+        "min_child_weight": 1.0,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "positive_class_weight": 3.63400450679654,
+        "decision_threshold": 0.35,
+        "feature_names": [
+          "url_length",
+          "host_length",
+          "primary_domain_length",
+          "subdomain_length",
+          "path_length",
+          "query_length",
+          "fragment_length",
+          "letter_count",
+          "digit_count",
+          "digit_ratio",
+          "special_char_ratio",
+          "unique_char_ratio",
+          "full_url_entropy",
+          "domain_entropy",
+          "longest_token_length",
+          "dot_count",
+          "hyphen_count",
+          "underscore_count",
+          "slash_count",
+          "question_mark_count",
+          "equals_count",
+          "ampersand_count",
+          "at_count",
+          "hash_count",
+          "percent_count",
+          "semicolon_count",
+          "subdomain_count",
+          "path_segment_count",
+          "query_param_count",
+          "https_flag",
+          "has_port_flag",
+          "has_credentials_flag",
+          "ip_host_flag",
+          "shortener_flag",
+          "punycode_flag",
+          "suspicious_tld_flag",
+          "suspicious_token_count",
+          "suspicious_host_token_count",
+          "suspicious_path_token_count",
+          "host_digit_ratio",
+          "tld_length",
+          "long_host_flag",
+          "long_url_flag",
+          "double_slash_path_flag"
+        ],
+        "random_state": 42
+      },
+      "feature_schema_name": "url_only",
+      "feature_schema_version": 3,
+      "base_score": -1.2903352101483727,
+      "trees": [
+        {
+          "is_leaf": false,
+          "feature_index": 7,
+          "threshold": 13.5,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 14,
+            "threshold": 29.5,
+            "left": {
+              "is_leaf": true,
+              "weight": 0.08607580580162942
+            },
+            "right": {
+              "is_leaf": true,
+              "weight": 3.496791706066753
+            }
+          },
+          "right": {
+            "is_leaf": true,
+            "weight": 2.3175929656487977
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 1.2627382257849358
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.78051685817638,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.238990413613403,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 18,
+              "threshold": 54.5,
+              "left": {
+                "is_leaf": true,
+                "weight": 0.4437404898971253
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 2.6380969137769195
+              }
+            },
+            "right": {
+              "is_leaf": true,
+              "weight": 0.754506984844735
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.9051554019947217,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.478713768115942,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 0,
+                "threshold": 76.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.6079630747767166
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 3.1243353873706927
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.07275132275132275,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.1900463052425443
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.7186365751400556
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.5300120048019208,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.989953899752514,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.866976982269547
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 3.1580006379439425
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 4.188426876893592,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.4044113827485
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 3.080801140235567
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 9,
+          "threshold": 0.07569391392920805,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.606127104137061,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.6183473389355743,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.5388292730585906,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.09746803835804482
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.7398944924871196
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 5,
+                "threshold": 14.0,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.2987157659000094
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.5387595552323394
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.061991093360389,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 1,
+                "threshold": 56.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6480427872065609
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.131396451070752
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.031088917525773196,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.213794084360753
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.4457451880609935
+                }
+              }
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 3.8786841479181806,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 39,
+              "threshold": 0.3449519230769231,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.5724503550461275,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.0830673277511706
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.8492013107770597
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.7466216216216216,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.131349434274189
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 3.714606305112772
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.473300883861573,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.29912280701754385,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.1024842913031923
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.7656423704027695
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.8490542645098724,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.790116054406552
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.420608479907907
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 3.6395604043637695,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.29173531701512195
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.131042193856441,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.025487230976589,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.8858280691364318,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8578775229934935
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.574861070611096
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.4818796068796069,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.066523763267043
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.815168440772519
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.457270290796676,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 17,
+                "threshold": 0.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.8923527788891767
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0000035383938561
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 4,
+                "threshold": 54.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 2.0543258497590795
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 2.2548767510291365
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.5852361424165897
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.03825404526358,
+          "left": {
+            "is_leaf": true,
+            "weight": 0.1534270875684283
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.348434708492862,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.6245995009662737,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.17445652173913043,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9962541602061101
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.372641197093683
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.04379795396419438,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.4308104243113868
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.6779751116841133
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.35429852320675104,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.4746275460442595,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.889300290624419
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.7377824801753636
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.1556998556998557,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.4809857327992189
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.7239637812998156
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.4204788435709324
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.36165628250421694
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 3.636136547724204,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.523543809286173,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 2.9057018234425094,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 0,
+                "threshold": 21.0,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.8200003311895342
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.6807215050076776
+                }
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": -0.36815068705703846
+              }
+            },
+            "right": {
+              "is_leaf": true,
+              "weight": -0.5873972136840996
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 3.998731055218614,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 3.698407498184908,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 27,
+                "threshold": 0.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.3374361656109955
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.474450917277876
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 4,
+                "threshold": 9.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6317170360056624
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1338837378933484
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.5015134964109627,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 4.4106950444097865,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8158584271620355
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.4192246490199012
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.07294900221729489,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.2235405326795294
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.455799706199196
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.2615894034004586
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.22883928665158987
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.7799326124602235,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 11,
+            "threshold": 0.6566964285714285,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.1564536459234778,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.03629776021080369,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.3547486753562537
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.6633764896546757
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.04669331395348837,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.5068266110394177
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.736928140806053
+                }
+              }
+            },
+            "right": {
+              "is_leaf": true,
+              "weight": -0.39266681893651934
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 39,
+            "threshold": 0.6256256256256256,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.6211556383970177,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 8,
+                "threshold": 1.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9379044133254341
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.343273830938802
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 4.08440934524794,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.24589895798398415
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0739017215580426
+                }
+              }
+            },
+            "right": {
+              "is_leaf": true,
+              "weight": 1.2670356669647937
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.038994668090783,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 3.821261469300441,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 4,
+              "threshold": 222.0,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.535120401474836,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.2623402572306042
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.253834929815636
+                }
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 1.934196081821472
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.8434976260021454,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.7832395964338246,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.013513490375147
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.5076504696228892
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.8613887120054082,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.08208924517064475
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.5504922115414895
+                }
+              }
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.350026803636902,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.197121270915908,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 4.0901333943733125,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.7432602235995284
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0421985033478598
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 17,
+                "threshold": 0.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.0737192811831227
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.0845971464603981
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.45246862317134,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 1,
+                "threshold": 23.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8366603105541288
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.28814695422331
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 4,
+                "threshold": 311.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.2956913232061478
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.6619728081162389
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.14770770608165526
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.6230224757220695,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.02834900706674699
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 39,
+            "threshold": 0.015877016129032258,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.563301282051282,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.10591491841491842,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.802900524276203
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.2313000587162541
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.8377192982456141,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.20189964695400525
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.6919941424011334
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.29603547209181014,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.409737309895319,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.2712561482680185
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1166422778626819
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 7,
+                "threshold": 14.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.7391289785178332
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.2659512204438699
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.10872555946142914
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.09382029118409374
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.08698267949424231
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.06303850943498053
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.0373888814577334,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.13484564892804093
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 14,
+            "threshold": 12.5,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 27,
+              "threshold": 1.5,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.031754032258064516,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.7682756783329371
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1404498246623311
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.3620104841196423,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9524765315658158
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.30308728363784676
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.280283579657146,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.05607966457023061,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6484844442622496
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.994655070874268
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.06114659604299735,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.2213769171068405
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.9726521061356701
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 3.6394654715461723,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.4300290567732381
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 10,
+            "threshold": 0.05540208717004297,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 3.8829442332659827,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.7440928610629705,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.02076079137002368
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.4290979898489354
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 4.307004290365697,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6124487692163758
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0470769921414294
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 11,
+              "threshold": 0.8248081841432224,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.929015952971452,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6429228666435355
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.9671477432030395
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 4,
+                "threshold": 3.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.10491679755647967
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.8297444765119986
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.0407145788318767
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.04186080909542135
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 3.7891301925896914,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.2792580843673179
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.496352379737159,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 4.006742783016245,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 27,
+                "threshold": 31.0,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.4884129008761282
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.21576667260552
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 4.091443368202436,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.40337404622615275
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.997363506869253
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 10,
+              "threshold": 0.07380174291938998,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 14,
+                "threshold": 19.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.7894140508842918
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.1888080867894857
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 25,
+                "threshold": 3.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8142760099829078
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -2.296456997930715
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.03402134596635718
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.7783645097711984,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.04363897998848568
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.905251153840788,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.8434976260021454,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.08452380952380953,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.10939969130166846
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.8153807060136689
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.10874155405405406,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.1567090982483012
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0094485720017918
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 4.09862331670439,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.03774928774928775,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.2088506665945441
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.9200500984630843
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 0,
+                "threshold": 32.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.5659843422422938
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0894369437561842
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 10,
+          "threshold": 0.04896632566069906,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.004927246287767791
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 3.7399938959341776,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 8,
+              "threshold": 7.5,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.664015267002358,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.23024976708462283
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.3008785814760219
+                }
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 1.8865962751319745
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.672548847042913,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.5113695090439276,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6436680883579744
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.4580597182305592
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 14,
+                "threshold": 16.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6516914433688762
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.083115186159112
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.020619004820119705
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.0345011071418115,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.10084609236213518
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.4977662426729195,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 4.139414040409486,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.8787564170981046,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.36194274998220377
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.7713685240214795
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 3,
+                "threshold": 18.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.7144349053505247
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0721039697091712
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.2071068124474348,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.06391489361702127,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9893344669437187
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.38558148271260684
+                }
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 1.1083110497650153
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.03529881440817,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.08464810338473175
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.49495322515809,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 3,
+              "threshold": 20.5,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.15894736842105261,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.2870038399556004
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0243779233527897
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 4.156079640328984,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6941029860776293
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0890648452740608
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 8,
+              "threshold": 14.5,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.0485837922895358,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9718614244321422
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.19626090659491705
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.06732131054669058,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.0901918313745398
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.8939096660556952
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 10,
+          "threshold": 0.04987562189054727,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.011820633169439463
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 9,
+            "threshold": 0.11483516483516484,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.012989203778677462,
+              "left": {
+                "is_leaf": true,
+                "weight": 0.01425158056554207
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 0,
+                "threshold": 34.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 1.1345303148130257
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.11207537430583701
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.17974358974358973,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.11834733893557423,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.5855829803171663
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -1.354358561930509
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 40,
+                "threshold": 7.0,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.9274361941811311
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -2.3662157786405897
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.021229816573849394
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.00487420065230114
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.012481699304438926
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.009458226449665668
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.038994668090783,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.08937834424702497
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.497930134828179,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 4.027077975899953,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.5822372849695183,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.09247556867941226
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.6509324370148054
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 2,
+                "threshold": 10.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8945573266437328
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.18612391460754463
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 10,
+              "threshold": 0.07328261356008056,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 9,
+                "threshold": 0.17912885662431943,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8253896693935066
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0467327486600277
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 38,
+                "threshold": 0.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.18894780212724796
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.118018533856597
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.7750529482049586,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.3348208208863754,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 10,
+              "threshold": 0.0103359863255168,
+              "left": {
+                "is_leaf": true,
+                "weight": -0.15363664942715996
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.05466998754669987,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.5729767450444857
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.13624368411411575
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.691178954040157,
+              "left": {
+                "is_leaf": true,
+                "weight": -0.015987518060745057
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.03229166666666666,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.10721507003779757
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.9344007893523323
+                }
+              }
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 39,
+            "threshold": 0.027402402402402402,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 10,
+              "threshold": 0.03007688828584351,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 11,
+                "threshold": 0.6191683569979716,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.18620135007732852
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": -0.45767658649999643
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 2,
+                "threshold": 5.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.3349765748629377
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.32667447655542825
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 1,
+              "threshold": 21.5,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 14,
+                "threshold": 10.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6084330538743137
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.07371516354548965
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 3,
+                "threshold": 33.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8725453566387407
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.082392861554155
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 13,
+          "threshold": 3.780893041524345,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 13,
+            "threshold": 3.5327259734223255,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 3,
+              "threshold": 29.5,
+              "left": {
+                "is_leaf": true,
+                "weight": -0.06083438077354766
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 1.9244566659410354
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.752381990285216,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.5646378282312465,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.14472038280969926
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.04474506014075902
+                }
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 1.8312936981349797
+              }
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 0,
+            "threshold": 25.5,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 4,
+              "threshold": 6.0,
+              "left": {
+                "is_leaf": true,
+                "weight": -0.3080505572056231
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 0.7241315551200583
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 39,
+              "threshold": 0.12095088819226751,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 4.151165189684816,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.4377423325651499
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.9549262436580788
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.2891006842619746,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8151484921509974
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.085477780926737
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.011471560332310393
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.0036402535314769987
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 3.7907535276318765,
+          "left": {
+            "is_leaf": true,
+            "weight": -0.2091694686318223
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.498803303104136,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.029055860419304913,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.7618368601866683,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.4870577775964864
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.0035791494369857013
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.9778608452990003,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8506530177886849
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.39206536154222577
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.1697680456984594,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 10,
+                "threshold": 0.04987562189054727,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.910682144548202
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.14833714036327664
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 4.616985821461638,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8002658806478951
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.028505635120022
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 12,
+          "threshold": 4.037979056698109,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 3.8208453366605295,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 30,
+              "threshold": 0.5,
+              "left": {
+                "is_leaf": true,
+                "weight": -0.162383476597262
+              },
+              "right": {
+                "is_leaf": true,
+                "weight": 2.135660318796624
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 13,
+              "threshold": 3.6789368431446237,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.8791876417691515,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.8040623950011706
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.49091836535108513
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.964274503034144,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.09611192274980204
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.6205266859169848
+                }
+              }
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 4.498207830729042,
+            "left": {
+              "is_leaf": false,
+              "feature_index": 9,
+              "threshold": 0.21778656126482213,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 13,
+                "threshold": 3.4853121107376666,
+                "left": {
+                  "is_leaf": true,
+                  "weight": -0.11358523671571516
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.4638792759087887
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.27386363636363636,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.2793783640753346
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0939353624466528
+                }
+              }
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.5817663762306005,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 39,
+                "threshold": 0.0822072072072072,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.2907811863149655
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.028402057007487
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 14,
+                "threshold": 21.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.6048481205122309
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 1.0192605446597531
+                }
+              }
+            }
+          }
+        },
+        {
+          "is_leaf": false,
+          "feature_index": 11,
+          "threshold": 0.8651515151515152,
+          "left": {
+            "is_leaf": false,
+            "feature_index": 12,
+            "threshold": 3.5360444922862126,
+            "left": {
+              "is_leaf": true,
+              "weight": -0.31174965233173574
+            },
+            "right": {
+              "is_leaf": false,
+              "feature_index": 12,
+              "threshold": 4.3031678911726186,
+              "left": {
+                "is_leaf": false,
+                "feature_index": 12,
+                "threshold": 3.6572303812707663,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.14328327046175776
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.2921991821484763
+                }
+              },
+              "right": {
+                "is_leaf": false,
+                "feature_index": 4,
+                "threshold": 37.5,
+                "left": {
+                  "is_leaf": true,
+                  "weight": 0.3792375342220252
+                },
+                "right": {
+                  "is_leaf": true,
+                  "weight": 0.8642776818440971
+                }
+              }
+            }
+          },
+          "right": {
+            "is_leaf": false,
+            "feature_index": 4,
+            "threshold": 10.5,
+            "left": {
+              "is_leaf": true,
+              "weight": -0.4114563781702003
+            },
+            "right": {
+              "is_leaf": true,
+              "weight": 2.0625071488698117
+            }
+          }
+        },
+        {
+          "is_leaf": true,
+          "weight": 0.0016766633489985366
+        }
+      ]
+    }
+  ]
+}
