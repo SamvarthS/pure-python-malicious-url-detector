@@ -1,73 +1,76 @@
-# Pure Python Malicious URL Detector
+# Malicious URL Detector
 
-A pure-Python malicious URL classifier built from scratch with:
+A Python-based malicious URL classifier that uses URL structure and domain characteristics to detect whether a URL is malicious.
 
-- URL-only feature extraction using the Python standard library
-- a custom gradient-boosted tree model inspired by XGBoost
-- a final saved model that can score a pasted URL directly
-- a domain-aware post-check to reduce obvious false positives on clean root domains
+The project includes:
 
-This project is designed to be easy to run locally from the terminal without needing external ML libraries.
+* Custom gradient-boosted decision trees built without external ML libraries
+* URL-only feature extraction
+* A saved model for direct URL prediction
+* Additional domain analysis to reduce false positives
 
-## Project Layout
+## Files
 
-- `train.py` trains a single boosted-tree model
-- `tune_hyperparameters.py` runs focused hyperparameter search
-- `build_precision_ensemble.py` builds the final ensemble model
-- `evaluate.py` evaluates a saved model on labeled CSV data
-- `predict.py` scores a single URL from the command line
-- `url_probability_cli.py` starts an interactive terminal CLI for repeated URL checks
-- `model_final.json` is the canonical final model
+* `train.py`: Train a model
+* `tune_hyperparameters.py`: Hyperparameter tuning
+* `build_precision_ensemble.py`: Build the final ensemble
+* `evaluate.py`: Evaluate model performance
+* `predict.py`: Predict a single URL
+* `url_probability_cli.py`: Interactive command-line interface
+* `model_final.json`: Final trained model
 
-## Dataset Format
+## Requirements
 
-Use CSV files with at least these columns:
+* Python 3.8+
+* No external ML libraries required
+
+## Dataset
+
+CSV format:
 
 ```csv
 url,label
 https://example.com,0
-http://free-login-security-check.example.net/reset,1
+http://suspicious-site.example,1
 ```
 
-- `url`: raw URL string
-- `label`: `1` for malicious, `0` for benign
+* `0` = Benign
+* `1` = Malicious
 
-Extra engineered columns are ignored on purpose. The training and prediction pipelines both use the same URL-only feature schema so that a pasted URL can be scored without any external enrichment step.
+Only the URL itself is used. No external enrichment or metadata is required.
 
-If present, the default real datasets are:
+### Getting Data
 
-- `malicious_url_model/data/train_dataset.csv`
-- `malicious_url_model/data/test_dataset.csv`
+The model expects CSV files at:
 
-Those large real datasets are not intended to be committed to GitHub in a normal repo because of file-size limits. The repository is set up to track the code, sample data, tests, and final saved models, while keeping the large training and test CSVs local.
+```text
+malicious_url_model/data/train_dataset.csv
+malicious_url_model/data/test_dataset.csv
+```
+
+Public datasets such as PhishTank or the Kaggle Malicious URLs dataset work well. Large dataset files are not included in this repository because of file size limits.
 
 ## Quick Start
 
-From the project root:
-
-```bash
-cd "/Users/sammy/Documents/New project"
-```
-
-Train a model:
+### Train
 
 ```bash
 python3 train.py --model-out model.json
 ```
 
-Evaluate a saved model:
+### Evaluate
 
 ```bash
 python3 evaluate.py --model model_final.json
 ```
 
-Score one URL:
+### Predict
 
 ```bash
-python3 predict.py --model model_final.json --url "https://example.com/login"
+python3 predict.py --model model_final.json --url "https://example.com"
 ```
 
-Open the interactive CLI:
+### Interactive Mode
 
 ```bash
 python3 url_probability_cli.py
@@ -75,128 +78,39 @@ python3 url_probability_cli.py
 
 ## Interactive CLI
 
-The interactive CLI is the easiest way to use the final model in the terminal.
+The CLI lets you paste URLs repeatedly for instant scoring. It displays:
 
-Run:
+* Domain check summary
+* Raw model probability
+* Domain-adjusted probability
+* Final prediction
 
-```bash
-python3 url_probability_cli.py
-```
+Results are color-coded:
 
-Then paste a URL when prompted:
+* Green: Low risk
+* Yellow: Medium risk
+* Red: High risk or malicious
 
-```text
-URL> https://example.com/login
-```
+## How It Works
 
-Type `exit` or `quit` to stop.
+The final prediction combines two layers.
 
-The CLI shows:
+First, a gradient-boosted tree model scores the full URL using lexical and structural features.
 
-- a domain check section
-- raw model probability
-- domain-adjusted probability
-- raw prediction
-- final prediction
+Second, a domain-quality check analyzes the root domain to reduce false positives on legitimate URLs while still flagging suspicious ones.
 
-The terminal output is color-coded:
+The domain check considers signals such as:
 
-- green for lower-risk outcomes
-- yellow for medium-risk signals
-- red for high-risk signals or malicious results
-
-## How The Final Decision Works
-
-The final CLI output combines two layers:
-
-1. The boosted-tree model scores the full URL using lexical and structural URL features.
-2. A domain-focused post-check looks at root-domain quality to reduce false positives and catch obviously synthetic domains.
-
-The domain check currently considers signals such as:
-
-- root-domain hyphen count
-- suspicious or malformed TLD shape
-- root-domain length
-- subdomain count
-- digit-to-letter ratio
-- host digit density
-- host entropy
-- suspicious digit-heavy chaining across subdomains
-
-This makes it easier to down-weight path-heavy false positives on legitimate domains while still pushing obviously suspicious domains upward.
-
-## Training
-
-Train with the default real dataset paths:
-
-```bash
-python3 train.py --model-out model.json
-```
-
-Or pass explicit datasets:
-
-```bash
-python3 train.py \
-  --train-data malicious_url_model/data/train_dataset.csv \
-  --test-data malicious_url_model/data/test_dataset.csv \
-  --model-out model.json
-```
-
-Useful options:
-
-- `--max-train-rows`
-- `--max-test-rows`
-- `--n-estimators`
-- `--learning-rate`
-- `--validation-ratio`
-
-The trainer uses manageable sampling by default because full pure-Python training on millions of rows is slow.
-
-## Hyperparameter Tuning
-
-Run focused tuning around the current baseline:
-
-```bash
-python3 tune_hyperparameters.py --model-out model_tuned.json --results-out tuning_results.json
-```
-
-Run a broader search:
-
-```bash
-python3 tune_hyperparameters.py --search-mode broad --model-out model_tuned.json
-```
-
-## Final Ensemble
-
-Build the final ensemble from the tuned and untuned models:
-
-```bash
-python3 build_precision_ensemble.py
-```
-
-The saved final ensemble can then be used through:
-
-- `model_final.json`
-- `predict.py`
-- `evaluate.py`
-- `url_probability_cli.py`
-
-## Evaluation
-
-Evaluate a saved model:
-
-```bash
-python3 evaluate.py --model model_final.json
-```
-
-Write the report to JSON:
-
-```bash
-python3 evaluate.py --model model_final.json --report-out evaluation_report.json
-```
+* Hyphen count
+* Domain length
+* Subdomain depth
+* Digit-to-letter ratio
+* Host entropy
+* TLD patterns
+* Digit-heavy chaining across subdomains
 
 ## Notes
 
-- This is a learning-oriented implementation, not a production replacement for the real `xgboost` library.
-- The model is intentionally URL-only. It does not depend on Chromium, page rendering, or live website inspection.
-- Real-world performance will depend heavily on dataset quality, labeling quality, and sampling strategy.
+* Built entirely in Python with no external ML dependencies.
+* Uses only URL-based features. No page rendering or live site inspection is performed.
+* This project is intended as a learning and research implementation, not a production replacement for libraries like XGBoost.
